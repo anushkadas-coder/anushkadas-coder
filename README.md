@@ -10,7 +10,7 @@
 </h3>
 
 <p align="center">
-  <img src="./anime_panoramic_banner.gif"
+  <img src="./anime_banner_short.gif"
        width="100%"
        alt="Kimi ni Todoke anime banner" />
 </p>
