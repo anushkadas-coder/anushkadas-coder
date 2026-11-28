@@ -35,9 +35,6 @@
 
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> *when i'm not coding, you'll probably find me drawing, winning debates, reading manga, or solving puzzles every once in a while. i'm a living proof that a human can function with black coffee as their primary blood type. my interests naturally gravitate toward anything that adds to the growing body of human knowledge.*<br><br/>
 
-<p align="center">
-  <img src="https://media1.tenor.com/m/ENw8yPDCiSQAAAAC/kimi-ni-todoke-lunch.gif" width="400px" alt="Coding character" />
-</p>
 <h4 align="center">
   <i>sayonara!🌸</i>
 </h4>
