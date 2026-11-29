@@ -34,7 +34,6 @@
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> ***isolating synthetic fingerprints: a frequency-domain approach to robust deepfake detection using 2d fft and lightweight cnns*** | **[read paper <img src="https://api.iconify.design/pixelarticons/external-link.svg?color=%232EC866" width="16" align="center">](https://anushkadas-coder.github.io/Deepfake_FFT_Submission.pdf)**
 
 <img src="https://api.iconify.design/pixelarticons/chevron-right.svg?color=%232EC866" width="16" align="center"> *when i'm not coding, you'll probably find me drawing, winning debates, reading manga, or solving puzzles every once in a while. i'm a living proof that a human can function with black coffee as their primary blood type. my interests naturally gravitate toward anything that adds to the growing body of human knowledge.*<br><br/>
-
 <h4 align="center">
   <i>sayonara!🌸</i>
 </h4>
