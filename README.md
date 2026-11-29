@@ -1,34 +1,3 @@
-
-<table>
-<tr>
-<td width="62%" valign="middle">
-
-*i'm a **software** and* **ml engineer** *building intelligent systems and full-stack ai applications that solve real-world problems. with hands-on experience in web dev, i'm an **Amazon ml summer school (mlss)'26** scholar, selected for **Stanford's code in place'26**, a 3-time hackathon winner and the author of **2 research papers** in applied ai/ml. i'm an active member of* **Google's women techmakers** *and* **IEEE robotics and automation society on ml** *and* **NVIDIA developer community.**
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-<h3 align="center">
-<i>ml engineer • aiml researcher • web developer</i>
-</h3>
-
-<h3 align="center">
-<a href="https://anushkadas-coder.github.io/">portfolio</a> /
-<a href="https://linkedin.com/in/anushka-das-467437316">linkedin</a> /
-<a href="mailto:anushkadas05das@gmail.com">email</a> /
-<a href="https://twitter.com/anushkasys">x</a>
-</h3>
-
-<img src="https://i.pinimg.com/originals/d9/79/81/d97981d78cffba4e6cce4ffb768f24a7.gif" width="100%" alt="Coding character"/>
-
-</td>
-</tr>
-</table>
-
-
-
-
 <h3 align="center">
   <i>ml engineer • aiml researcher • web developer</i>
 </h3>
